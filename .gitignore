@@ -1,0 +1,7 @@
+# Archivo para ignorar archivos y carpetas en Git
+
+# Dependencias de Node.js (se reinstalan con 'npm install')
+node_modules/
+
+# Archivo de variables de entorno (contiene secretos y contraseñas)
+.env
